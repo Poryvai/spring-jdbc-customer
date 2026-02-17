@@ -1,0 +1,97 @@
+
+REST API Customer
+---------------------
+
+Postman для тесту REST API
+https://www.postman.com/
+
+
+(1) Fetching data
+
+GET
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers
+
+No data available yet.
+
+
+(2) Creating data
+
+POST
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers
+
+
+{
+    "name": "Tom",
+    "phone": "+380638907787",
+    "address": "22 Khreshchatyk Street, Kyiv, 01001"
+}
+
+{
+    "name": "Lisa",
+    "phone": "+380674443257",
+    "address": "1, Slovatskoho St, Lviv, 79000"
+}
+
+{
+    "name": "Jack",
+    "phone": "+380501113257",
+    "address": "2 Privokzalna Square, Kharkiv, 61052"
+}
+
+
+(3) Fetching all data
+
+GET
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers
+
+
+(4) Fetching data by id
+
+GET
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers/2
+
+Also, by a non-existent id
+
+GET
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers/17
+
+
+(5) Fetching the last record in the table.
+
+GET
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers/last-entity
+
+
+(6) Updating data by id
+
+PUT
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers/3
+
+{
+    "name": "Tom",
+    "phone": "+380637777777",
+    "address": "22 Khreshchatyk Street, Kyiv, 01001"
+}
+
+Also, trying to update by a non-existent id.
+
+(7) Fetching a record by name.
+GET
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers/query-by-name?name=Jack
+
+Also, trying to search by a non-existent name
+
+GET
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers/query-by-name?name=Lucy
+
+(8) Deleting data by id
+
+DELETE
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers/3
+
+Also, trying to delete again with the same id and with a non-existent id.
+
+DELETE
+http://localhost:8080/Spring-Jdbc-Customer-1.0-SNAPSHOT/api/v1/customers/3
+
+
